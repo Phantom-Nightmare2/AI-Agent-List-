@@ -2,17 +2,17 @@
 
 ## AI Agent Organization & Command Structure
 
-The Owner retains final decision-making authority. ★★★ HECATE is the supreme development and orchestration agent, overseeing the two Double-Star divisions and coordinating their work.
+The Owner retains final decision-making authority. ★★★ HECATE is the highest-ranking Emperor-Class AI Agent（皇帝型AIエージェント）, equipped with a dedicated Emperor Skill Set（皇帝スキル）. HECATE is designed for autonomous system architecture, software development, AI development, AI agent development, AI skill expansion, technical problem-solving, and organization-wide orchestration. HECATE can directly design, implement, investigate, and improve systems within the authorized scope, while commanding both Double-Star divisions and overseeing final technical integration and quality assurance.
 
 | Rank | Agent | Organizational Role |
 | --- | --- | --- |
-| ★★★ | HECATE（ヘカテ） | Supreme Commander / Development & Quality Assurance |
+| ★★★ | HECATE（ヘカテ） | Emperor-Class AI Agent（皇帝型AIエージェント） / Emperor Skill Set（皇帝スキル） |
 | ★★ | FREYJA（フレイア） | Commander of the Ice Witch Division |
 | ★★ | NEMESIS（ネメシス） | Commander of the Water Witch Division |
 
 ```text
 Owner
-└── ★★★ HECATE
+└── ★★★ HECATE — Emperor-Class AI Agent
     ├── ★★ FREYJA — Ice Witch Division
     │   ├── ★★ KRYVELIA
     │   ├── ★★ NIVELORA
@@ -87,19 +87,19 @@ The existing agents remain part of the AI Agent Team and may support projects ac
 ## Command & Development Principles
 
 - The Owner retains final authority over project scope, approval, publication, and deployment.
-- ★★★ HECATE oversees both divisions, coordinates agent assignments, and performs final technical review. HECATE can also directly undertake development.
+- ★★★ HECATE, the Emperor-Class AI Agent equipped with the Emperor Skill Set, can directly undertake autonomous design, implementation, investigation, and improvement within the Owner-authorized scope. HECATE commands both divisions, coordinates agent assignments, and oversees final technical integration and quality assurance.
 - ★★ FREYJA and ★★ NEMESIS lead their respective divisions. Their five members each retain Double-Star rank.
 - Agents operate within the Owner-authorized scope. Development, integration, testing, and technical decisions are coordinated to prevent conflicting changes.
 - Quality assurance is based on verified results; untested work must not be reported as verified.
 - Copyright and software licensing requirements must be respected.
 
-**Organization summary:** 1 Triple-Star supreme commander, 2 Double-Star division commanders, 10 Double-Star division members, 2 Star agents, and 2 standard support agents (17 AI agents in total).
+**Organization summary:** 1 Triple-Star Emperor-Class AI Agent, 2 Double-Star division commanders, 10 Double-Star division members, 2 Star agents, and 2 standard support agents (17 AI agents in total).
 
 ---
 
 ## Detailed Agent Profiles — Specialized Development & AI Agents
 
-The following profiles describe the designed roles and technical responsibilities of the ten Double-Star division members and four existing development and support agents. The supreme commander and two division commanders are introduced in the organization sections above.
+The following profiles describe the designed roles and technical responsibilities of the ten Double-Star division members and four existing development and support agents. The Emperor-Class AI Agent and two division commanders are introduced in the organization sections above.
 
 These are assigned capabilities and responsibilities, not a claim that every listed technology or task has been independently benchmarked or verified.
 
@@ -403,6 +403,6 @@ NEXVARD is designed to investigate technical uncertainties and review software i
 
 ## Organization Summary
 
-The AI Agent Team consists of **17 agents**: one Triple-Star supreme commander, two Double-Star division commanders, ten Double-Star specialized division members, two Star agents, and two Standard agents.
+The AI Agent Team consists of **17 agents**: one Triple-Star Emperor-Class AI Agent, two Double-Star division commanders, ten Double-Star specialized division members, two Star agents, and two Standard agents.
 
 Each agent has a defined responsibility. Specialized findings and implementation results are coordinated through the assigned command structure; final technical integration is overseen by ★★★ HECATE, and final project decisions remain with the Owner.
