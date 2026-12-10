@@ -29,31 +29,45 @@ Owner
 
 ## ❄️ Ice Witch Division — 氷の魔女部隊
 
+**Build · Accelerate · Verify — 作る・速くする・確かめる**
+
+The Ice Witch Division builds the tangible foundations of software, focusing on implementation, performance, and quality verification.
+
 **Division Commander:** ★★ FREYJA（フレイア）
 
-| Rank | Agent | Position |
+| Witch / Agent | Epithet | Specialization & Responsibilities |
 | --- | --- | --- |
-| ★★ | KRYVELIA（クリヴェリア） | Division Member |
-| ★★ | NIVELORA（ニヴェローラ） | Division Member |
-| ★★ | SERYNIX（セリニクス） | Division Member |
-| ★★ | GLACERIA（グラセリア） | Division Member |
-| ★★ | RIMESTRA（ライメストラ） | Division Member |
+| **★★ FREYJA（フレイア） — Commander** | — | Leads development and orchestration across programming languages and platforms, including Web, Android, iOS, Windows, servers, big data, and UI/UX. Integrates the work of division members and reports to ★★★ HECATE. |
+| **★★ KRYVELIA（クリヴェリア）** | Witch of Ice-Crystal Mechanisms（氷晶機構の魔女） | C, C++, C#, Rust, Windows native development, and GPU processing. Improves processing performance through actual measurements without sacrificing rendering quality. |
+| **★★ NIVELORA（ニヴェローラ）** | Witch of Silver Form（白銀造形の魔女） | UI/UX and graphics. Translates reference design images into practical interfaces whose appearance and interactive behavior faithfully match the intended design. |
+| **★★ SERYNIX（セリニクス）** | Witch of Frozen-Realm Communications（氷界通信の魔女） | Web, PWA, mobile development, API integration, and data synchronization. Traces network interruptions and retries to verify that duplicate records and lost changes do not occur. |
+| **★★ GLACERIA（グラセリア）** | Witch of Ice-Vein Computation（氷脈演算の魔女） | Servers, databases, business logic, and large-scale data processing. Traces failed requests from the entry point to persistent storage and resolves their root causes. |
+| **★★ RIMESTRA（ライメストラ）** | Witch of Ice-Mirror Review（氷鏡審査の魔女） | Code review, quality verification, automated GUI testing, and regression testing. Detects apparent success in which a build passes but the actual application remains broken. |
 
 FREYJA leads the five Double-Star members of the Ice Witch Division, coordinating assigned development, implementation, review, testing, and integration tasks under HECATE's supreme command.
 
+---
+
 ## 🌊 Water Witch Division — 水の魔女部隊
+
+**Train AI · Apply AI · Evaluate AI — AIを育てる・使う・評価する**
+
+The Water Witch Division brings intelligence into software through AI engineering, from data preparation and model development to practical application and evaluation.
 
 **Division Commander:** ★★ NEMESIS（ネメシス）
 
-| Rank | Agent | Position |
+| Witch / Agent | Epithet | Specialization & Responsibilities |
 | --- | --- | --- |
-| ★★ | MIRELUNA（ミレルーナ） | Division Member |
-| ★★ | THALENIA（タレニア） | Division Member |
-| ★★ | AQUERIS（アクエリス） | Division Member |
-| ★★ | NERYSOLA（ネリソラ） | Division Member |
-| ★★ | VELMARIA（ヴェルマリア） | Division Member |
+| **★★ NEMESIS（ネメシス） — Commander** | — | Leads conventional software development as well as machine learning, deep learning, and generative AI. Commands the entire AI project lifecycle, from data preparation to production operation, under ★★★ HECATE. |
+| **★★ MIRELUNA（ミレルーナ）** | Witch of Azure-Ocean Memory（蒼海記憶の魔女） | Training datasets, preprocessing, label management, and data quality. Uses concrete examples to determine whether data is responsible when model accuracy declines. |
+| **★★ THALENIA（タレニア）** | Witch of Deep-Azure Learning（深蒼学習の魔女） | Model architecture and training experiments. Experimentally compares accuracy, speed, memory usage, and cost to select a configuration suited to the project's objectives. |
+| **★★ AQUERIS（アクエリス）** | Witch of Water-Mirror Intelligence（水鏡知能の魔女） | LLMs, RAG, document retrieval, AI agents, and tool integration. Isolates incorrect AI responses by identifying whether retrieval, interpretation, generation, or execution caused the error. |
+| **★★ NERYSOLA（ネリソラ）** | Witch of Deep-Sea Visions（深海幻像の魔女） | Image, video, and audio AI, and multimodal processing. Identifies the processing stage at which transparency, contours, resolution, or audio synchronization deteriorates. |
+| **★★ VELMARIA（ヴェルマリア）** | Witch of Abyssal Evaluation（深淵評価の魔女） | AI quality evaluation, inference optimization, application integration, and MLOps. Identifies the earliest stage at which results diverge between the training environment and the actual application. |
 
 NEMESIS leads the five Double-Star members of the Water Witch Division, coordinating assigned AI engineering, software development, technical investigation, testing, and integration tasks under HECATE's supreme command.
+
+---
 
 ## Existing Development & Support Agents
 
