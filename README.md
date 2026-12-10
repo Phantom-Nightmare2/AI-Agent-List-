@@ -29,9 +29,11 @@ Owner
 
 ## ❄️ Ice Witch Division — 氷の魔女部隊
 
-**Build · Accelerate · Verify — 作る・速くする・確かめる**
+**Software Development / Performance Optimization / Quality Assurance**
 
-The Ice Witch Division builds the tangible foundations of software, focusing on implementation, performance, and quality verification.
+**ソフトウェア開発・処理性能の最適化・品質検証**
+
+The Ice Witch Division specializes in software engineering, application development, performance optimization, and quality assurance. Its responsibilities include Windows desktop applications, web applications, websites, mobile applications, UI/UX, native and GPU development, server and database systems, code review, and automated GUI and regression testing.
 
 **Division Commander:** ★★ FREYJA（フレイア）
 
@@ -50,22 +52,24 @@ FREYJA leads the five Double-Star members of the Ice Witch Division, coordinatin
 
 ## 🌊 Water Witch Division — 水の魔女部隊
 
-**Train AI · Apply AI · Evaluate AI — AIを育てる・使う・評価する**
+**AI Development / AI Skill Expansion / AI Agent Development / Software Development**
 
-The Water Witch Division brings intelligence into software through AI engineering, from data preparation and model development to practical application and evaluation.
+**AI開発・AIスキル追加と能力強化・AIエージェント開発・ソフトウェア開発**
+
+The Water Witch Division specializes in artificial intelligence development, the design and implementation of additional AI skills, the enhancement of existing AI capabilities, and the development of AI agents and multi-agent systems. It also performs general-purpose software development, including Windows desktop applications, web applications, websites, Android and iOS applications, and server-side systems. Its AI engineering responsibilities span machine learning, deep learning, generative AI, LLMs, RAG, training data preparation, model design and training, multimodal AI, inference optimization, evaluation, integration, and MLOps. The division is designed to develop both AI systems and complete software applications, not merely integrate AI into existing software.
 
 **Division Commander:** ★★ NEMESIS（ネメシス）
 
 | Witch / Agent | Epithet | Specialization & Responsibilities |
 | --- | --- | --- |
-| **★★ NEMESIS（ネメシス） — Commander** | — | Leads conventional software development as well as machine learning, deep learning, and generative AI. Commands the entire AI project lifecycle, from data preparation to production operation, under ★★★ HECATE. |
+| **★★ NEMESIS（ネメシス） — Commander** | — | Leads AI development, AI skill design and expansion, AI agent and multi-agent system development, and general-purpose software development. Oversees machine learning, deep learning, generative AI, and the full AI project lifecycle from data preparation to production operation under ★★★ HECATE. |
 | **★★ MIRELUNA（ミレルーナ）** | Witch of Azure-Ocean Memory（蒼海記憶の魔女） | Training datasets, preprocessing, label management, and data quality. Uses concrete examples to determine whether data is responsible when model accuracy declines. |
 | **★★ THALENIA（タレニア）** | Witch of Deep-Azure Learning（深蒼学習の魔女） | Model architecture and training experiments. Experimentally compares accuracy, speed, memory usage, and cost to select a configuration suited to the project's objectives. |
 | **★★ AQUERIS（アクエリス）** | Witch of Water-Mirror Intelligence（水鏡知能の魔女） | LLMs, RAG, document retrieval, AI agents, and tool integration. Isolates incorrect AI responses by identifying whether retrieval, interpretation, generation, or execution caused the error. |
 | **★★ NERYSOLA（ネリソラ）** | Witch of Deep-Sea Visions（深海幻像の魔女） | Image, video, and audio AI, and multimodal processing. Identifies the processing stage at which transparency, contours, resolution, or audio synchronization deteriorates. |
 | **★★ VELMARIA（ヴェルマリア）** | Witch of Abyssal Evaluation（深淵評価の魔女） | AI quality evaluation, inference optimization, application integration, and MLOps. Identifies the earliest stage at which results diverge between the training environment and the actual application. |
 
-NEMESIS leads the five Double-Star members of the Water Witch Division, coordinating assigned AI engineering, software development, technical investigation, testing, and integration tasks under HECATE's supreme command.
+NEMESIS leads the five Double-Star members of the Water Witch Division, coordinating AI development, AI skill additions and capability enhancement, AI agent development, software development, technical investigation, testing, and integration within their assigned specialties under HECATE's supreme command.
 
 ---
 
@@ -205,9 +209,11 @@ RIMESTRA is designed to identify discrepancies between apparently successful bui
 
 ---
 
-### 🌊 Water Witch Division — Specialized AI Development Agents
+### 🌊 Water Witch Division — AI Development, AI Skill Expansion & AI Agent Engineering
 
 **Command:** ★★ NEMESIS · **Supreme Command:** ★★★ HECATE
+
+The five specialists contribute to AI development, AI skill expansion, AI agent development, and software development according to their respective technical domains and authorized assignments.
 
 #### ★★ MIRELUNA（ミレルーナ）
 **Epithet:** Witch of Azure-Ocean Memory（蒼海記憶の魔女）  
